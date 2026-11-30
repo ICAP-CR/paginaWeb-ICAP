@@ -22,7 +22,7 @@ ICAP.etapas = (() => {
   const REGRESO = [...CENTROS].reverse().map((c, j) => medio(c - R, (CENTROS.length - 1 - j) % 2));
   const CIRCUITO = `M${CENTROS[0] - R} ${Y} ${IDA.join(' ')} ${REGRESO.join(' ')}`;
 
-  // El rayo es una tira de pedacitos que se siguen, como el del portafolio:
+  // El rayo es una tira de pedacitos que se siguen:
   // punta blanca y cola que se apaga hacia el azul ICAP.
   const COLORES = ['#ffffff', '#e0f3ff', '#bfe6ff', '#9fd8ff', '#7dd3fc', '#4FB2F2', '#2a9be0', '#0090DD', '#0077C8', 'rgba(0, 119, 200, .5)'];
   const VUELTA = 14; // segundos por circuito

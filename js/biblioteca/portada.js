@@ -1,4 +1,4 @@
-/* Hero de la tercera versión. Toma del brochure el degradado, el resplandor
+/* Hero de la versión Biblioteca. Toma del brochure el degradado, el resplandor
    y el círculo blanco con su órbita punteada, pero la composición es otra: el
    texto a la izquierda y, a la derecha, una órbita grande con las cuatro
    etapas de Generación de capacidades. El mismo rayito de luz de la página le

@@ -69,8 +69,7 @@
   .verticales .puerta { min-height: 0; }
 }
 
-/* Clásica: sólo dos botones, uno por departamento, y sin marca de agua (la
-   sección es corta y el escudo quedaba cortado) */
+/* Clásica: sólo dos botones, uno por departamento, y sin marca de agua */
 .c-departamentos { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
 .conozca a.c-boton-depto {
   display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 10px;

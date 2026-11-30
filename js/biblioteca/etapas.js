@@ -1,4 +1,4 @@
-/* Generación de capacidades, tercera versión. Arriba una línea de tiempo con
+/* Generación de capacidades, versión Biblioteca. Arriba una línea de tiempo con
    las cuatro etapas; abajo las bolitas del diagrama oficial y la tarjeta de la
    etapa. El rayito es el mismo de la versión interactiva y sigue los mismos
    arcos en zigzag (sin dibujarlos), pero se queda dando vueltas alrededor de la etapa

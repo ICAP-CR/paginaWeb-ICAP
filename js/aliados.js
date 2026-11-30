@@ -1,6 +1,6 @@
 /* Tira de organizaciones: avanza sola y se puede arrastrar (mouse o dedo),
    con inercia al soltar. Tocar un logo lo pinta a color y abre una nota con
-   sus proyectos y, al pie, el enlace a su sitio. La usan las dos versiones. */
+   sus proyectos y, al pie, el enlace a su sitio. La usan las tres versiones. */
 ICAP.aliados = (() => {
   const VELOCIDAD = -0.035; // px por milisegundo
   const UMBRAL_ARRASTRE = 6;

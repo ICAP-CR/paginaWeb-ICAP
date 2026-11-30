@@ -1,5 +1,5 @@
-/* Proyectos de Asistencia Técnica de la última década, tal cual el Brochure
-   Institucional (ICAP-vCard/src/proposals/propuesta-1/proyectosData.js).
+/* Proyectos de Asistencia Técnica de la última década, según el Brochure
+   Institucional.
    Cada fila: [título, cliente, etiquetas separadas por coma, región, desde, hasta].
    Para agregar un proyecto basta con sumar una fila. */
 window.ICAP = window.ICAP || {};

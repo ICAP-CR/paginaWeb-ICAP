@@ -1,6 +1,6 @@
 /* Las cuatro etapas de "Generación de capacidades" de
-   icap.ac.cr/asistencia-tecnica. Las descripciones son texto propuesto para
-   que la Unidad de Asistencia Técnica lo revise. */
+   icap.ac.cr/asistencia-tecnica. Las descripciones están pendientes
+   de revisión por la Unidad de Asistencia Técnica. */
 window.ICAP = window.ICAP || {};
 
 // Colores e íconos como en el diagrama de la página oficial.

@@ -1,6 +1,5 @@
-/* Áreas de especialización: la galaxia de Valores del brochure (ValuesWheel),
-   sobre fondo blanco. Las áreas orbitan el logo; cada cierto tiempo una viaja
-   al centro, hace "boop" y su ficha aparece a la par. */
+/* Áreas de especialización en órbita, sobre fondo blanco. Las áreas orbitan
+   el logo; cada cierto tiempo una viaja al centro y su ficha aparece a la par. */
 .areas { overflow: hidden; background: #fff; }
 
 .galaxia-y-ficha { display: grid; grid-template-columns: 7fr 5fr; gap: 32px; align-items: center; }

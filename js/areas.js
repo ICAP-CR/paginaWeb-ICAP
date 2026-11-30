@@ -1,4 +1,4 @@
-/* Áreas de especialización con la física orbital de ValuesWheel del brochure:
+/* Áreas de especialización en órbita:
    cada área tiene un lugar fijo en la órbita (nunca se cruzan) con un vaivén
    pequeño propio. En ciclo, una viaja al centro, el logo destella, se queda un
    momento y vuelve a su órbita; tocar una la llama de inmediato. */

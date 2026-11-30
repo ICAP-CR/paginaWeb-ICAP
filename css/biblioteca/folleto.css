@@ -87,8 +87,8 @@
 .izquierdo .fp-papel { border-radius: 4px 0 0 4px; background: linear-gradient(270deg, rgba(0, 0, 0, .07), transparent 14%) #FCFBF8; }
 .centro .fp-papel { background: linear-gradient(90deg, rgba(0, 0, 0, .05), transparent 10%, transparent 90%, rgba(0, 0, 0, .05)) #FCFBF8; }
 .derecho .fp-papel { border-radius: 0 4px 4px 0; background: linear-gradient(90deg, rgba(0, 0, 0, .07), transparent 14%) #FCFBF8; }
-/* Ojo: nada de filter ni opacity en .panel-f: aplanan el 3D y entonces las dos
-   caras se dibujan siempre (la de atrás, al revés). */
+/* .panel-f no debe llevar filter ni opacity: aplanan el 3D y las dos caras
+   se dibujan siempre (la de atrás, invertida). */
 
 /* Caras de afuera: el degradado, las ondas, la cápsula y el emblema */
 .fp-color {

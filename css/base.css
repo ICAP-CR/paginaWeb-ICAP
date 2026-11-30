@@ -1,4 +1,4 @@
-/* Paleta, tipografías y piezas compartidas (mismas del brochure ICAP-vCard).
+/* Paleta, tipografías y piezas compartidas.
    Los títulos de sección usan Yellowtail, como los de icap.ac.cr. */
 :root {
   --navy: #003366;
@@ -54,7 +54,7 @@ img { max-width: 100%; }
 .oscuro .encabezado p { color: #C7DDF0; }
 @media (max-width: 700px) { .encabezado { margin-bottom: 30px; } }
 
-/* Pastilla sobre los títulos (KickerBadge del brochure) */
+/* Pastilla sobre los títulos */
 .kicker {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--fuente-mono); font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
@@ -64,7 +64,7 @@ img { max-width: 100%; }
 .kicker::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brillo); box-shadow: 0 0 10px var(--brillo); }
 .kicker-oscuro { color: var(--celeste); border-color: rgba(159, 198, 232, .35); background: rgba(255, 255, 255, .06); }
 
-/* Rayita de luz con puntas de flecha: el toque de luz de AT en el brochure */
+/* Línea de luz con puntas de flecha */
 .luz { position: relative; display: block; height: 8px; width: 220px; max-width: 60%; animation: barrido 2.4s ease-in-out infinite; }
 .luz::before {
   content: ''; position: absolute; inset: 0; filter: blur(3px); opacity: .8;

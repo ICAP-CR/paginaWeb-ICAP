@@ -29,7 +29,7 @@
 .bolita.navy { box-shadow: 0 0 0 2px rgba(159, 198, 232, .5), inset 0 3px 8px rgba(255, 255, 255, .2); }
 .bolita.navy.activa { box-shadow: 0 0 0 3px rgba(159, 198, 232, .8), 0 0 26px -2px #4FB2F2; }
 
-/* Carrusel de tarjetas, con el mismo estilo que la ficha de servicios */
+/* Carrusel de tarjetas */
 .carrusel-etapas { min-width: 0; overflow: hidden; border-radius: 28px; }
 .pista-etapas { display: flex; transition: transform .8s var(--suave-salida); }
 .tarjeta-etapa {

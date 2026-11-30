@@ -1,5 +1,5 @@
 /* Las 14 áreas de especialización con que se clasifican los proyectos de
-   Asistencia Técnica (mismas del brochure: etiquetas.js). `ic` es el nombre
+   Asistencia Técnica (las mismas del brochure). `ic` es el nombre
    del ícono de Lucide y `desc` el texto de la ficha en la esfera de áreas. */
 window.ICAP = window.ICAP || {};
 

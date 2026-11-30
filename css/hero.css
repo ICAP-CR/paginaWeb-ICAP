@@ -1,5 +1,4 @@
-/* Hero: conserva el degradado institucional, el resplandor y las ondas del
-   brochure (Hero.jsx), pero con composición propia: texto alineado a la
+/* Hero: degradado institucional, resplandor y ondas; texto alineado a la
    izquierda y las cifras como una lista con líneas finas a la derecha. */
 .hero {
   position: relative; overflow: hidden; color: #fff;

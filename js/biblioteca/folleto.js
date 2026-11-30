@@ -1,5 +1,5 @@
-/* Conozca más, versión Biblioteca: un brochure tríptico que se despliega como
-   uno de verdad. Tiene tres paneles: el del centro queda fijo, el derecho se
+/* Conozca más, versión Biblioteca: un brochure tríptico que se despliega.
+   Tiene tres paneles: el del centro queda fijo, el derecho se
    dobla sobre él y el izquierdo se dobla encima de todo (su cara de afuera es
    la portada).
    - Primer toque: el panel izquierdo se abre hacia la izquierda; se ven las
