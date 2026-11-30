@@ -17,7 +17,7 @@ ICAP.folleto = (() => {
   const DEPARTAMENTOS = [
     {
       nombre: 'Asistencia técnica', color: '#0B5A96', ic: 'handshake',
-      url: 'https://icap-cr.github.io/ICAP-vCard/',
+      url: 'https://icap.ac.cr/html/brochure/',
       desc: 'Acompañamiento a instituciones públicas de la región, de la mano de una red de especialistas.',
       secciones: [
         ['compass', 'Misión'], ['sparkles', 'Valores'], ['layout-grid', 'Áreas de especialización'],
@@ -26,7 +26,7 @@ ICAP.folleto = (() => {
     },
     {
       nombre: 'Académico', color: '#3F7F2A', ic: 'graduation-cap',
-      url: 'https://icap-cr.github.io/ICAP-vCard/docencia/',
+      url: 'https://icap.ac.cr/html/brochure/docencia/',
       desc: 'Formación de posgrado, investigación y publicaciones para la gestión pública centroamericana.',
       secciones: [
         ['graduation-cap', 'Formación'], ['lightbulb', 'Impacto'], ['flask-conical', 'Investigación'],

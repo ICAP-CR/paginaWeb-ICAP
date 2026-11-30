@@ -9,15 +9,17 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700;800;900&family=Yellowtail&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Yellowtail&display=swap" rel="stylesheet">
 
+  <!-- Un hero como portada de libro, las áreas en un librero, las etapas con
+       el rayo de luz sobre la etapa en la que se está y las organizaciones. -->
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/etapas.css">
-  <link rel="stylesheet" href="css/areas.css">
+  <link rel="stylesheet" href="css/biblioteca/portada.css">
   <link rel="stylesheet" href="css/aliados.css">
   <link rel="stylesheet" href="css/conozca.css">
-  <link rel="stylesheet" href="css/switch.css">
+  <link rel="stylesheet" href="css/biblioteca/folleto.css">
+  <link rel="stylesheet" href="css/biblioteca/libros.css">
+  <link rel="stylesheet" href="css/biblioteca/etapas.css">
 
   <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <script defer src="js/datos/etiquetas.js"></script>
@@ -25,92 +27,75 @@
   <script defer src="js/datos/proyectos.js"></script>
   <script defer src="js/datos/aliados.js"></script>
   <script defer src="js/util.js"></script>
-  <script defer src="js/hero.js"></script>
-  <script defer src="js/etapas.js"></script>
-  <script defer src="js/areas.js"></script>
   <script defer src="js/aliados.js"></script>
-  <script defer src="js/main.js"></script>
-  <script defer src="js/switch.js"></script>
+  <script defer src="js/biblioteca/portada.js"></script>
+  <script defer src="js/biblioteca/libros.js"></script>
+  <script defer src="js/biblioteca/etapas.js"></script>
+  <script defer src="js/biblioteca/folleto.js"></script>
+  <script defer src="js/biblioteca/main.js"></script>
 </head>
 <body>
 
-  <nav class="cambio-version" aria-label="Versión de la página">
-    <a href="index.html" aria-current="page">Interactiva</a>
-    <a href="clasica.html">Clásica</a>
-    <a href="biblioteca.html">Biblioteca</a>
-  </nav>
-
-  <!-- Hero: degradado institucional y ondas; texto a la izquierda y cifras
-       en lista a la derecha -->
-  <section class="hero" id="inicio">
-    <div class="hero-resplandor" aria-hidden="true"></div>
-    <div class="hero-fondo" aria-hidden="true">
-      <div class="onda-capa respiro-lento">
-        <svg class="deriva-lenta" viewBox="0 0 1600 600" preserveAspectRatio="none">
-          <path d="M0 470 C 220 535, 580 405, 800 470 C 1020 535, 1380 405, 1600 470" stroke-width="1.6" opacity=".2" />
-        </svg>
-      </div>
-      <div class="onda-capa respiro-lento" style="opacity:.1">
-        <svg class="deriva-lenta" viewBox="0 0 1600 600" preserveAspectRatio="none">
-          <path d="M0 530 C 250 490, 550 570, 800 530 C 1050 490, 1350 570, 1600 530" stroke-width="1.2" />
-        </svg>
-      </div>
-    </div>
-
-    <div class="contenedor hero-contenido">
-      <div class="hero-texto-col">
-        <span class="hero-kicker sube" style="animation-delay:90ms"><i></i>Unidad de Asistencia Técnica</span>
-        <h1 class="sube" style="animation-delay:180ms">Asistencia técnica</h1>
-        <p class="hero-texto sube" style="animation-delay:300ms">
+  <!-- Hero: degradado, resplandor y círculo blanco; texto a la izquierda y la
+       órbita de las etapas a la derecha -->
+  <section class="portada" id="inicio">
+    <div class="po-resplandor" aria-hidden="true"></div>
+    <img class="po-agua" src="assets/img/icap-logo-mark.png" alt="" aria-hidden="true" draggable="false">
+    <div class="contenedor po-contenido">
+      <div>
+        <h1 class="po-sube" style="animation-delay:150ms">Asistencia técnica</h1>
+        <span class="po-lema po-sube" style="animation-delay:300ms">del dato a la práctica</span>
+        <p class="po-texto po-sube" style="animation-delay:450ms">
           Nuestros servicios de asistencia técnica se ofrecen en toda la región, con especial énfasis en
           Centroamérica y República Dominicana, contando con una red de especialistas a nivel mundial.
         </p>
-        <a class="desliza sube" href="#areas" style="animation-delay:420ms">Deslizá<i data-lucide="chevron-down"></i></a>
       </div>
-      <div class="cifras sube" id="cifras" style="animation-delay:360ms"></div>
+      <div class="orbita" id="orbita"></div>
     </div>
   </section>
 
-  <!-- Áreas de especialización: esfera orbital -->
-  <section class="bloque areas" id="areas">
+  <!-- Áreas de especialización: un librero de tres niveles, un libro por área, y el libro elegido abierto a la derecha -->
+  <section class="bloque biblioteca" id="areas">
     <div class="contenedor">
       <header class="encabezado revelar">
         <span class="kicker">Nuestros temas apuntan a la matriz del futuro</span>
         <h2>Áreas de especialización</h2>
         <p>
           Un mundo complejo requiere de gobiernos y organizaciones inteligentes, con rápida capacidad de ajuste,
-          adaptación y resiliencia para mantener su valor estratégico.
+          adaptación y resiliencia. Cada libro con nombre es un área y el grosor de su lomo es la cantidad de proyectos.
         </p>
       </header>
-      <div class="galaxia-y-ficha revelar">
-        <div class="galaxia" id="galaxia">
-          <div class="nucleo" id="nucleo">
-            <span class="nucleo-halo"></span>
-            <span class="nucleo-logo"><img src="assets/img/icap-logo-mark.png" alt="ICAP" draggable="false"></span>
-          </div>
+    </div>
+    <div class="pared revelar">
+      <div class="sala">
+        <div class="librero" id="estante"></div>
+        <!-- Columna del lector: indicación mientras no hay libro abierto; el libro elegido se abre aquí -->
+        <div class="lado-libro">
+          <div class="lector-intro" id="lectorIntro"></div>
+          <div class="libro-abierto" id="libroAbierto" role="region" aria-labelledby="libroTitulo" hidden></div>
         </div>
-        <div class="ficha-area-hueco" id="fichaArea" aria-live="polite"></div>
       </div>
     </div>
   </section>
 
   <!-- Generación de capacidades -->
-  <section class="bloque" id="etapas">
+  <section class="bloque etapas3" id="etapas">
     <div class="contenedor">
       <header class="encabezado revelar">
         <span class="kicker">Cómo trabajamos</span>
         <h2>Generación de capacidades</h2>
         <p>Cada asistencia va del dato a la práctica: acompañamos a la institución hasta que el cambio se adopta.</p>
       </header>
-      <div class="etapas revelar">
-        <div class="ruta" id="ruta"></div>
-        <div class="carrusel-etapas" id="carruselEtapas"></div>
+      <div class="linea-tiempo revelar" id="submenuEtapas" role="tablist" aria-label="Etapas"></div>
+      <div class="etapas3-cuerpo revelar">
+        <div class="ruta3" id="ruta3"></div>
+        <div class="tarjeta3-hueco" id="tarjeta3" role="tabpanel" aria-live="polite"></div>
       </div>
     </div>
   </section>
 
   <!-- Conozca más: invita a ver los dos departamentos en el brochure -->
-  <section class="bloque conozca sin-serifa" id="conozca">
+  <section class="bloque conozca" id="conozca">
     <img class="conozca-agua" src="assets/img/icap-escudo.svg" alt="" aria-hidden="true" draggable="false">
     <div class="contenedor">
       <header class="encabezado revelar">
@@ -118,26 +103,16 @@
         <h2>Dos departamentos, un mismo instituto</h2>
         <p>Esta página resume la asistencia técnica. En el brochure en línea encontrará a detalle los dos departamentos del ICAP: quiénes somos, qué hacemos y cómo contactarnos.</p>
       </header>
-      <div class="puertas verticales revelar">
-        <a class="puerta" href="https://icap-cr.github.io/ICAP-vCard/" target="_blank" rel="noopener" style="--c:var(--azul)">
-          <span class="puerta-icono"><i data-lucide="handshake"></i></span>
-          <small>Departamento</small>
-          <h3>Asistencia técnica</h3>
-          <p>Acompañamiento a instituciones públicas de la región, de la mano de una red de especialistas.</p>
-          <ul><li>Misión</li><li>Valores</li><li>Áreas</li><li>Presencia</li><li>Proyectos</li><li>Autoridades</li><li>Contacto</li></ul>
-          <span class="puerta-ir">Ver en el brochure<i data-lucide="arrow-up-right"></i></span>
-        </a>
-        <a class="puerta" href="https://icap-cr.github.io/ICAP-vCard/docencia/" target="_blank" rel="noopener" style="--c:#6DB33F">
-          <span class="puerta-icono"><i data-lucide="graduation-cap"></i></span>
-          <small>Departamento</small>
-          <h3>Académico</h3>
-          <p>Formación de posgrado, investigación y publicaciones para la gestión pública centroamericana.</p>
-          <ul><li>Formación</li><li>Impacto</li><li>Investigación</li><li>Publicaciones</li><li>Áreas</li><li>Autoridades</li><li>Contacto</li></ul>
-          <span class="puerta-ir">Ver en el brochure<i data-lucide="arrow-up-right"></i></span>
-        </a>
-      </div>
-      <div class="conozca-accion revelar">
-        <a class="conozca-boton" href="https://icap-cr.github.io/ICAP-vCard/" target="_blank" rel="noopener">Abrir el brochure<i data-lucide="arrow-up-right"></i></a>
+      <!-- Un brochure que se hojea: portada, secciones y el enlace. Las pestañas
+           cambian de departamento. -->
+      <div class="folletos revelar" id="folletos">
+        <div class="folleto-escena">
+          <div class="folleto" id="folleto" title="Toque para pasar la página"></div>
+        </div>
+        <div class="tomo-texto">
+          <div class="tomo-pestanas" role="tablist" aria-label="Departamentos" id="folletoPestanas"></div>
+          <div class="tomo-panel" id="folletoPanel" role="tabpanel" aria-live="polite"></div>
+        </div>
       </div>
     </div>
   </section>
