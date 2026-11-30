@@ -40,8 +40,6 @@ img { max-width: 100%; }
 
 /* Secciones */
 .bloque { position: relative; padding: 88px 0; }
-/* Las secciones se alternan: una clara (celeste) y una oscura (navy). */
-.bloque.oscuro { background: linear-gradient(180deg, var(--navy-hondo), var(--navy)); color: #fff; }
 @media (max-width: 700px) { .bloque { padding: 60px 0; } }
 
 .encabezado { text-align: center; max-width: 720px; margin: 0 auto 44px; }
@@ -50,8 +48,6 @@ img { max-width: 100%; }
   font-size: clamp(2.3rem, 5vw, 3.4rem); line-height: 1.1; margin: 14px 0 12px;
 }
 .encabezado p { color: var(--texto-suave); line-height: 1.7; }
-.oscuro .encabezado h2 { color: #fff; }
-.oscuro .encabezado p { color: #C7DDF0; }
 @media (max-width: 700px) { .encabezado { margin-bottom: 30px; } }
 
 /* Pastilla sobre los títulos */
@@ -62,27 +58,10 @@ img { max-width: 100%; }
   border: 1px solid rgba(0, 119, 200, .25); background: rgba(255, 255, 255, .6);
 }
 .kicker::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brillo); box-shadow: 0 0 10px var(--brillo); }
-.kicker-oscuro { color: var(--celeste); border-color: rgba(159, 198, 232, .35); background: rgba(255, 255, 255, .06); }
-
-/* Línea de luz con puntas de flecha */
-.luz { position: relative; display: block; height: 8px; width: 220px; max-width: 60%; animation: barrido 2.4s ease-in-out infinite; }
-.luz::before {
-  content: ''; position: absolute; inset: 0; filter: blur(3px); opacity: .8;
-  background: linear-gradient(90deg, transparent, rgba(79, 178, 242, .55) 18%, #5cc9ff 40%, #7dd3fc 50%, #5cc9ff 60%, rgba(79, 178, 242, .55) 82%, transparent);
-}
-.luz::after {
-  content: ''; position: absolute; left: 8%; right: 8%; top: 50%; height: 2px; transform: translateY(-50%);
-  background: linear-gradient(90deg, #4FB2F2, #7dd3fc 42%, #fff 50%, #7dd3fc 58%, #4FB2F2);
-  clip-path: polygon(0% 50%, 16% 0%, 84% 0%, 100% 50%, 84% 100%, 16% 100%);
-}
-@keyframes barrido { 0%, 100% { opacity: .65; transform: scaleX(.92); } 50% { opacity: 1; transform: scaleX(1); } }
 
 /* Animaciones compartidas */
 .revelar { opacity: 0; transform: translateY(26px); transition: opacity .7s var(--suave-salida), transform .7s var(--suave-salida); }
 .revelar.visto { opacity: 1; transform: none; }
-
-@keyframes boop { 0% { transform: scale(1); } 35% { transform: scale(1.14); } 60% { transform: scale(.97); } 100% { transform: scale(1); } }
-.boop { animation: boop .5s var(--resorte) both; }
 
 @keyframes entraFicha { 0% { opacity: 0; transform: translateY(18px) scale(.96); } 100% { opacity: 1; transform: none; } }
 @keyframes girar { to { transform: rotate(360deg); } }

@@ -1,4 +1,4 @@
-/* Conozca más, versión Biblioteca: un brochure tríptico que se despliega.
+/* Conozca más: un brochure tríptico que se despliega.
    Tiene tres paneles: el del centro queda fijo, el derecho se
    dobla sobre él y el izquierdo se dobla encima de todo (su cara de afuera es
    la portada).

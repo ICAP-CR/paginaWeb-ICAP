@@ -80,7 +80,7 @@ ICAP.libros = (() => {
       </button>`;
   }
 
-  // Un libro de área salta (.saltando en libros.css). Si ya está saltando,
+  // Un libro de área salta (.saltando en areas.css). Si ya está saltando,
   // termina su salto; al pasar el puntero por varios queda una estela.
   const SALTO = 750; // ms, igual que la animación salto
   function saltar(lomo, demora = 0) {

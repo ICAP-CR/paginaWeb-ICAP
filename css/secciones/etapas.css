@@ -1,5 +1,5 @@
-/* Generación de capacidades, versión Biblioteca: una línea de tiempo con las
-   etapas, las bolitas del diagrama con el rayo de la interactiva dando vueltas
+/* Generación de capacidades: una línea de tiempo con las
+   etapas, las bolitas del diagrama con el rayo de luz dando vueltas
    en la etapa activa (etapas.js lo mueve) y una tarjeta clara, con tipografía
    de libro, en vez de un fondo plano. */
 .etapas3 { --serif: 'Source Serif 4', Georgia, serif; background: var(--celeste-claro); }

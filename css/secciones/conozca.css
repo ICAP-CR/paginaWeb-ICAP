@@ -1,4 +1,8 @@
-/* Conozca más, versión Biblioteca: el brochure tríptico (folleto.js) a la
+/* Conozca más: el fondo blanco y la marca de agua del escudo. */
+.conozca { position: relative; overflow: hidden; background: #fff; }
+.conozca-agua { position: absolute; width: 520px; right: -120px; top: 40px; opacity: .04; transform: rotate(-8deg); pointer-events: none; }
+
+/* El brochure tríptico (js/secciones/conozca.js) a la
    izquierda y, a la derecha, las pestañas de los departamentos con su texto.
    El color de cada departamento sale de --c; el ancho de cada panel, de --w.
    El escenario siempre mide tres paneles, así que cerrado el brochure queda
@@ -29,7 +33,7 @@
 /* El giro de cada pliegue va en dos tramos: hasta quedar de canto (90°) y de
    ahí hasta el final. Justo en la mitad, cuando la hoja casi no se ve, cambia
    de cara: así al abrir se ve la portada y luego la página de adentro, y al
-   cerrar al revés, sin que nada se asome al revés. folleto.js pone
+   cerrar al revés, sin que nada se asome al revés. conozca.js pone
    .gira-abre o .gira-cierra al pliegue mientras dura (1.4s). El izquierdo
    arranca desde --desde: si la portada estaba levantada por el mouse, sale
    de ahí y no pega un brinco hasta cerrada. */

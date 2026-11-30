@@ -1,4 +1,4 @@
-/* Hero de la versión Biblioteca. Toma del brochure el degradado, el resplandor
+/* Hero (portada). Toma del brochure el degradado, el resplandor
    y el círculo blanco con su órbita punteada, pero la composición es otra: el
    texto a la izquierda y, a la derecha, una órbita grande con las cuatro
    etapas de Generación de capacidades. El mismo rayito de luz de la página le
@@ -22,7 +22,7 @@ ICAP.portada = (() => {
   const PIE = 'Del diagnóstico a la implementación';
   const SALIDA = 300; // ms, igual que la transición de .po-cifra.saliendo
 
-  // El rayo: la misma tira de pedacitos de la versión interactiva sobre un
+  // El rayo: una tira de pedacitos de luz sobre un
   // círculo que arranca arriba y gira en el sentido del reloj.
   const COLORES = ['#ffffff', '#e0f3ff', '#bfe6ff', '#9fd8ff', '#7dd3fc', '#4FB2F2', '#2a9be0', '#0090DD', '#0077C8', 'rgba(0, 119, 200, .5)'];
   const CIRCULO = `M200 ${200 - R} A${R} ${R} 0 1 1 199.99 ${200 - R}`;

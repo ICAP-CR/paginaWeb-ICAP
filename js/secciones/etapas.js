@@ -1,6 +1,6 @@
-/* Generación de capacidades, versión Biblioteca. Arriba una línea de tiempo con
+/* Generación de capacidades. Arriba una línea de tiempo con
    las cuatro etapas; abajo las bolitas del diagrama oficial y la tarjeta de la
-   etapa. El rayito es el mismo de la versión interactiva y sigue los mismos
+   etapa. El rayito es el mismo de la portada y sigue los mismos
    arcos en zigzag (sin dibujarlos), pero se queda dando vueltas alrededor de la etapa
    elegida. Si se cambia de etapa, sigue su camino por los arcos hasta llegar a
    la nueva; si se cambia otra vez antes de que llegue, sólo cambia de rumbo.
@@ -15,7 +15,7 @@ ICAP.etapas3 = (() => {
   const CENTROS = [70, 190, 310, 430];
   const etapas = ICAP.ETAPAS;
 
-  // La misma tira de pedacitos del rayo de la versión interactiva: punta blanca
+  // La misma tira de pedacitos del rayo de la portada: punta blanca
   // y cola que se apaga hacia el azul ICAP, a la misma velocidad.
   const COLORES = ['#ffffff', '#e0f3ff', '#bfe6ff', '#9fd8ff', '#7dd3fc', '#4FB2F2', '#2a9be0', '#0090DD', '#0077C8', 'rgba(0, 119, 200, .5)'];
   const VELOCIDAD = 215; // unidades del viewBox por segundo, como el circuito de 14 s

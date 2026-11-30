@@ -1,4 +1,4 @@
-/* Arranque de la versión Biblioteca: cada sección se pinta sola y los bloques
+/* Arranque de la página: cada sección se pinta sola y los bloques
    .revelar aparecen al hacer scroll. */
 ICAP.portada.iniciar();
 ICAP.libros.iniciar();
